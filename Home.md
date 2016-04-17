@@ -1,6 +1,6 @@
 ### Latest build:
 
-[0.1 DEV](http://link.linksoft.io/prolink-latest.jar)
+[0.1 DEV](http://link.linksoft.io/prolink-latest.jar) - initial build
 
 
 ### Previous builds:
